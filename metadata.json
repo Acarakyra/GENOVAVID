@@ -1,0 +1,8 @@
+
+{
+  "name": "GENOVAVID by akuRSK",
+  "description": "Professional AI Video Generation Tool powered by Veo 3.1. Developed by akuRSK.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
